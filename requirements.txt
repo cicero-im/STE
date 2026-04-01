@@ -1,4 +1,4 @@
-marimo == 0.13.8
+marimo == 0.16.4
 pandas == 2.2.3
 matplotlib == 3.10.3
 numpy == 2.2.6
